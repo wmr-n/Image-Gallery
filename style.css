@@ -1,0 +1,58 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.gallery__wrap {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 3rem auto;
+
+}
+
+.gallery {
+    width: 100%;
+    display: flex;
+    overflow-x: scroll;
+}
+
+.scroll__btns {
+    margin: 0 2rem;
+    width: 50px;
+    height: 50px;
+    cursor: pointer;
+}
+
+.row {
+    width: 100%;
+    display: grid;
+    grid-template-columns: auto auto auto;
+    gap: 1.5rem;
+    padding: 1rem;
+    justify-content: center;
+    flex: none;
+}
+
+.gallery__model {
+    filter: grayscale(100%);
+    width: 400px;
+    height: 600px;
+    border-radius: 1rem;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+    cursor: pointer;
+}
+
+.gallery__model:hover {
+    filter: grayscale(0);
+    cursor: pointer;
+    transform: scale(1.05);
+    transition: transform 0.3s ease;
+}
+
+.gallery::-webkit-scrollbar {
+    display: none;
+    ;
+}
